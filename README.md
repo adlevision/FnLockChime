@@ -7,7 +7,7 @@ This is a tiny utility that plays chimes when FnLock is toggled on or off for PC
 The executable is compiled for ARM64, but an X64 build should be possible with the source code provided in the .zip file.
 
 To use FnLock Announce:
-1. Download [FnLock.zip](./FnLock Announce.zip).
+1. Download [FnLock Chime (ARM64).zip](https://github.com/adlevision/FnLockChime/releases/download/ARM64-v1/FnLock.Chime.arm64.zip).
  2. copy the files from the .zip archive into the folder of your choice on your computer.
  3. Make it run automatically:
     - If you know how to use Task Scheduler, create a task to run it on startup or login (this is tricky); or,
